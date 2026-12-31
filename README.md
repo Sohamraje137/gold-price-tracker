@@ -9,8 +9,8 @@ PYTHONPATH=src python3 -m gold_tracker --llm      # + Qwen interpretation
 sh scripts/run_local.sh
 python3 -m pytest -q   # or: PYTHONPATH=src python3 -m unittest discover -s tests
 ```
-Env: `FRED_API_KEY` (optional, CSV fallback), `QWEN_BASE_URL` (default http://localhost:11434/v1 Ollama),
-`QWEN_MODEL` (default qwen2.5:7b-instruct), `SLACK_WEBHOOK_URL` (optional, --slack).
+Env: `FRED_API_KEY` (optional, CSV fallback), `LLM_BASE_URL` (default http://localhost:11434/v1 Ollama),
+`LLM_MODEL` (default qwen3.8:27b), `SLACK_WEBHOOK_URL` (optional, --slack).
 
 ## Data
 FRED daily: T5YIE, T10YIE, DFII10, DGS10, DGS2. Market (config.json, Stooq no-key, url_template pluggable):
@@ -26,3 +26,8 @@ GitHub Actions `.github/workflows/daily.yml`: 22:00 UTC daily + manual, commits 
 Local OpenClaw: see openclaw/AGENT.md (allowlisted browsing, fetch-plan schema, LLM never invents numbers).
 
 Not Financial Advice. Check Rates Futures.
+
+## Model choice (any OpenAI-compatible)
+Default `qwen3.8:27b` (24-32GB). Smaller: `qwen3.5:9b` (8GB), `gpt-oss:20b` (16GB), `glm-4.7-flash` (24-32GB).
+Cloud/server: `deepseek-v4.1-flash:cloud`, `glm-5.3-flash:cloud` via Ollama cloud or provider API: set LLM_BASE_URL, LLM_MODEL, LLM_API_KEY. Cloud sends signals.json off-device.
+QWEN_* env names still work as aliases.

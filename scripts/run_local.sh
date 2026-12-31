@@ -1,1 +1,1 @@
-#!/bin/sh\nset -eu\ncd "$(dirname "$0")/.."\nexport QWEN_BASE_URL="${QWEN_BASE_URL:-http://localhost:11434/v1}"\nexport QWEN_MODEL="${QWEN_MODEL:-qwen2.5:7b-instruct}"\nPYTHONPATH=src python3 -m gold_tracker --llm "$@"\n
+#!/bin/sh\nset -eu\ncd "$(dirname "$0")/.."\nexport LLM_BASE_URL="${LLM_BASE_URL:-http://localhost:11434/v1}"\nexport LLM_MODEL="${LLM_MODEL:-qwen3.8:27b}"\nPYTHONPATH=src python3 -m gold_tracker --llm "$@"\n

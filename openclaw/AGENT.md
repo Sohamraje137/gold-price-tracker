@@ -8,6 +8,6 @@ Role: interpret deterministic output, guide browsing only when required.
   Visit only if Python fetch failed or user asks for rates-futures context. No logins, no paywalls.
 - Every output ends: Not Financial Advice. Check Rates Futures.
 ## Daily flow (local)
-1. `PYTHONPATH=src python -m gold_tracker --llm`  (QWEN_BASE_URL/QWEN_MODEL env)
+1. `PYTHONPATH=src python -m gold_tracker --llm`  (LLM_BASE_URL/LLM_MODEL env)
 2. Read data/summary.md, send via OpenClaw channel (Slack/email/Telegram).
 3. If fetch failed: propose fetch plan, visit allowlisted URL, extract, rerun script. Never hand-type values into CSV.

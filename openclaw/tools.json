@@ -28,12 +28,12 @@
   ],
   "llm": {
     "env": [
-      "QWEN_BASE_URL",
-      "QWEN_MODEL",
-      "QWEN_API_KEY"
+      "LLM_BASE_URL",
+      "LLM_MODEL",
+      "LLM_API_KEY"
     ],
     "default_base": "http://localhost:11434/v1",
-    "default_model": "qwen2.5:7b-instruct",
+    "default_model": "qwen3.8:27b",
     "temperature": 0.2
   }
 }
