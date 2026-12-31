@@ -1,0 +1,39 @@
+{
+  "tools": [
+    {
+      "name": "run_tracker",
+      "command": "PYTHONPATH=src python -m gold_tracker --llm",
+      "writes": [
+        "data/macro_tracker.csv",
+        "data/latest.json",
+        "data/signals.json",
+        "data/summary.md"
+      ]
+    },
+    {
+      "name": "read_signals",
+      "path": "data/signals.json"
+    },
+    {
+      "name": "fetch_plan",
+      "schema": {
+        "url": "allowlisted https URL",
+        "why": "string",
+        "extract": [
+          "fields"
+        ],
+        "stop_if": "string"
+      }
+    }
+  ],
+  "llm": {
+    "env": [
+      "QWEN_BASE_URL",
+      "QWEN_MODEL",
+      "QWEN_API_KEY"
+    ],
+    "default_base": "http://localhost:11434/v1",
+    "default_model": "qwen2.5:7b-instruct",
+    "temperature": 0.2
+  }
+}

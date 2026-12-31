@@ -1,0 +1,6 @@
+Adapted patterns (MIT-licensed, attribution retained):
+- komako-workshop/digital-oracle (MIT): zero-API-key provider pattern, agent-skill packaging.
+- Mycroft0121/MacroEcoDashboard (MIT): FRED series config, DFII10/T10YIE/gold framing.
+No code copied from unlicensed repos (Leo-CZ/fed-rates-dashboard, kensongan-prog/trading-advisor,
+mcornelia/openclaw-multi-model-router, nickzsche21/AirClaw, tradewithmeai/lewis-strat-trader):
+patterns/ideas only, see docs/REUSE.md.

@@ -1,0 +1,1 @@
+[project]\nname="gold-price-tracker"\nversion="0.1.0"\nrequires-python=">=3.10"\ndependencies=[]\n

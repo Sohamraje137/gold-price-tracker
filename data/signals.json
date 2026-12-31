@@ -1,0 +1,57 @@
+{
+  "signals": {
+    "T10YIE": {
+      "latest_date": "2026-12-30",
+      "latest": 2.16,
+      "chg_5d": 0.0,
+      "chg_20d": -0.02,
+      "chg_60d": -0.2,
+      "zscore_60d": -0.68
+    },
+    "DFII10": {
+      "latest_date": "2026-12-29",
+      "latest": 2.89,
+      "chg_5d": 0.02,
+      "chg_20d": 0.11,
+      "chg_60d": -0.04,
+      "zscore_60d": 0.88
+    },
+    "DGS2": {
+      "latest_date": "2026-12-29",
+      "latest": 4.85,
+      "chg_5d": -0.01,
+      "chg_20d": 0.11,
+      "chg_60d": -0.03,
+      "zscore_60d": 1.07
+    },
+    "DGS10": {
+      "latest_date": "2026-12-29",
+      "latest": 5.07,
+      "chg_5d": 0.05,
+      "chg_20d": 0.14,
+      "chg_60d": -0.22,
+      "zscore_60d": 0.32
+    },
+    "T5YIE": {
+      "latest_date": "2026-12-30",
+      "latest": 2.15,
+      "chg_5d": -0.01,
+      "chg_20d": -0.05,
+      "chg_60d": -0.21,
+      "zscore_60d": -0.85
+    },
+    "spread_2s10s": {
+      "latest_date": "2026-12-29",
+      "latest": 0.22,
+      "chg_5d": 0.06,
+      "chg_20d": 0.03,
+      "chg_60d": -0.19,
+      "zscore_60d": -0.69
+    }
+  },
+  "flags": [
+    "Real-rate tightening priced: breakevens down, DFII10 up 20d (gold headwind).",
+    "Bear steepening: 2s10s widening driven by higher DGS10."
+  ],
+  "verdict": "mixed / broadly priced in at current levels"
+}
